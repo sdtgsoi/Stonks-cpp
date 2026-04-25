@@ -18,15 +18,20 @@ void buyStock(int numStocks, string stocks[], double prices[], double portfolio[
     cout << "Enter your buget: ";
     cin >> temp;
     double budget = stod(temp);
+    bool flag = false;
     if (budget > 5.00) {
         for (int i=0; i < numStocks; i++) {
             if (equalsIgnoreCase(stocks[i], stockChosen)) {
                 portfolio[i] += budget/prices[i];
                 cout << "You successfully bought " << stockChosen << ".";
+                flag = true;
             }
         }
     } else {
         cout << "Budget must be at least 5" << endl;
+    }
+    if (!flag) {
+        cout << "Stock not found" << endl;
     }
 }
 
