@@ -4,6 +4,8 @@
 #include <sstream>
 using namespace std;
 
+// this program is a c++ practice by rewriting a programming assignment
+// previously written in Java
 bool equalsIgnoreCase(const std::string& a, const std::string& b) {
     return a.size() == b.size() && 
            std::equal(a.begin(), a.end(), b.begin(), [](char char1, char char2) {
